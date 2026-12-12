@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#12372a" />
+    <meta name="description" content="الموقع الرسمي لفريق رياديون للعمل التطوعي والمسؤولية المجتمعية" />
+    <title>رياديون | المسؤولية المجتمعية</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="رياديون الرئيسية">
+        <span class="brand-mark"><span>ر</span></span>
+        <span><strong>رياديون</strong><small>المسؤولية المجتمعية</small></span>
+      </a>
+      <nav class="nav" aria-label="القائمة الرئيسية">
+        <a href="#home" class="active">الرئيسية</a>
+        <a href="#about">من نحن</a>
+        <a href="#activities">أعمالنا</a>
+        <a href="#join">انضم إلينا</a>
+      </nav>
+      <button class="admin-button" id="openAdmin" type="button" aria-label="دخول الإدارة">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm7 9a7 7 0 0 0-14 0" /></svg>
+        الإدارة
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-orb hero-orb-one"></div>
+        <div class="hero-orb hero-orb-two"></div>
+        <div class="hero-content">
+          <span class="eyebrow"><i></i> معًا نصنع أثرًا يدوم</span>
+          <h1>نحن <em>رياديون</em><br />نقود العمل المجتمعي</h1>
+          <p>فريق تطوعي يؤمن بأن المبادرة الصغيرة تصنع تغييرًا كبيرًا، يعمل معًا لخدمة مجتمعنا ونشر روح العطاء.</p>
+          <div class="hero-actions">
+            <a class="primary-button" href="#join">انضم كمتطوع <span>←</span></a>
+            <a class="text-button" href="#activities">تعرف على أعمالنا <span>⌄</span></a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="مجموعة متطوعين">
+          <div class="visual-ring"></div>
+          <div class="visual-circle">
+            <div class="community-illustration">
+              <div class="sun"></div>
+              <div class="tree tree-right"><b></b><i></i></div>
+              <div class="team team-one"></div>
+              <div class="team team-two"></div>
+              <div class="team team-three"></div>
+            </div>
+          </div>
+          <div class="impact-card"><strong id="approvedCount">+0</strong><span>متطوع معتمد</span></div>
+          <div class="heart-card">♥</div>
+        </div>
+      </section>
+
+      <section class="stats" aria-label="إحصاءات الفريق">
+        <div><strong id="projectsCount">24</strong><span>مبادرة مجتمعية</span></div>
+        <div><strong id="volunteerCount">+150</strong><span>متطوع ومتطوعة</span></div>
+        <div><strong>12</strong><span>عامًا من الأثر</span></div>
+        <div><strong>5</strong><span>محاور عمل</span></div>
+      </section>
+
+      <section class="section about" id="about">
+        <div class="section-heading">
+          <span>من نحن</span>
+          <h2>فريق يؤمن بقوة المبادرة</h2>
+        </div>
+        <div class="about-grid">
+          <article>
+            <div class="icon-box">ر</div>
+            <h3>رسالتنا</h3>
+            <p>تمكين الشباب وبناء مجتمع متكافل قائم على المبادرة والعمل التطوعي المستدام.</p>
+          </article>
+          <article>
+            <div class="icon-box">أ</div>
+            <h3>رؤيتنا</h3>
+            <p>أن نكون نموذجًا ملهمًا في العمل التطوعي ونترك أثرًا إيجابيًا في كل مكان نخدم فيه.</p>
+          </article>
+          <article>
+            <div class="icon-box">ق</div>
+            <h3>قيمنا</h3>
+            <p>الإخلاص، روح الفريق، المسؤولية، الاحترام، والاستدامة في كل مبادرة نقوم بها.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section activities" id="activities">
+        <div class="section-heading">
+          <span>أعمالنا</span>
+          <h2>أثر نراه ونفخر به</h2>
+        </div>
+        <div class="activity-grid" id="activityGrid">
+          <article class="activity-card empty-card">
+            <div class="empty-icon">+</div>
+            <h3>قريبًا مبادراتنا الجديدة</h3>
+            <p>ستظهر هنا الصور والتقارير التي تنشرها إدارة الفريق.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="join-section" id="join">
+        <div class="join-copy">
+          <span class="eyebrow light"><i></i> كن جزءًا من الأثر</span>
+          <h2>هل أنت مستعد<br />لتصنع فرقًا؟</h2>
+          <p>سجّل بياناتك وسيتم مراجعة طلبك من الإدارة قبل اعتماد انضمامك إلى الفريق.</p>
+        </div>
+        <form class="join-form" id="volunteerForm">
+          <div class="form-row">
+            <label>الاسم الكامل<input name="name" required autocomplete="name" placeholder="أدخل اسمك الكامل" /></label>
+            <label>رقم الهاتف<input name="phone" required inputmode="tel" autocomplete="tel" placeholder="05xxxxxxxx" /></label>
+          </div>
+          <div class="form-row">
+            <label>العمر<input name="age" required type="number" min="15" max="80" placeholder="مثال: 21" /></label>
+            <label>المدينة<input name="city" required autocomplete="address-level2" placeholder="مدينتك" /></label>
+          </div>
+          <label>مجال اهتمامك
+            <select name="interest" required>
+              <option value="">اختر مجالًا</option>
+              <option>التنظيم والفعاليات</option>
+              <option>التصوير والإعلام</option>
+              <option>التنمية والاستدامة</option>
+              <option>الدعم الاجتماعي</option>
+              <option>التطوع العام</option>
+            </select>
+          </label>
+          <label>نبذة قصيرة<textarea name="bio" rows="3" placeholder="أخبرنا لماذا تريد التطوع معنا"></textarea></label>
+          <button class="submit-button" type="submit">إرسال طلب الانضمام <span>←</span></button>
+          <p class="form-status" id="volunteerStatus" role="status"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand footer-brand" href="#home">
+        <span class="brand-mark"><span>ر</span></span>
+        <span><strong>رياديون</strong><small>المسؤولية المجتمعية</small></span>
+      </a>
+      <p>معًا لنصنع أثرًا يدوم © <span id="year"></span></p>
+      <button class="footer-admin" id="openAdminFooter" type="button">دخول الإدارة</button>
+    </footer>
+
+    <dialog class="modal" id="loginModal">
+      <button class="modal-close" type="button" data-close aria-label="إغلاق">×</button>
+      <div class="modal-icon">ر</div>
+      <h2>لوحة الإدارة</h2>
+      <p>أدخل بيانات حساب المدير المعتمد</p>
+      <form id="loginForm">
+        <label>البريد الإلكتروني<input name="email" type="email" autocomplete="username" /></label>
+        <label>كلمة المرور<input name="password" type="password" autocomplete="current-password" required /></label>
+        <button class="submit-button" type="submit">دخول</button>
+        <p class="form-status" id="loginStatus"></p>
+      </form>
+    </dialog>
+
+    <dialog class="modal admin-modal" id="adminModal">
+      <button class="modal-close" type="button" data-close aria-label="إغلاق">×</button>
+      <div class="admin-header">
+        <div><span>لوحة التحكم</span><h2>إدارة رياديون</h2></div>
+        <button type="button" class="logout-button" id="logoutAdmin">تسجيل الخروج</button>
+      </div>
+      <div class="admin-tabs">
+        <button class="active" type="button" data-tab="volunteers">طلبات التطوع</button>
+        <button type="button" data-tab="publish">نشر مبادرة</button>
+      </div>
+      <div class="admin-panel active" id="volunteersPanel">
+        <div class="table-wrap"><table>
+          <thead><tr><th>المتطوع</th><th>الهاتف</th><th>المدينة</th><th>الاهتمام</th><th>الحالة</th><th>الإجراء</th></tr></thead>
+          <tbody id="volunteersTable"></tbody>
+        </table></div>
+      </div>
+      <div class="admin-panel" id="publishPanel">
+        <form id="publishForm" class="publish-form">
+          <label>عنوان المبادرة<input name="title" required placeholder="مثال: حملة كسوة الشتاء" /></label>
+          <label>وصف المبادرة<textarea name="description" required rows="4" placeholder="اكتب تفاصيل المبادرة وأثرها"></textarea></label>
+          <label>الصور أو المقاطع<input name="media" type="file" accept="image/*,video/*" multiple /></label>
+          <button class="submit-button" type="submit">نشر في الصفحة الرئيسية</button>
+          <p class="form-status" id="publishStatus"></p>
+        </form>
+      </div>
+    </dialog>
+
+    <script src="./config.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+    <script src="./app.js" defer></script>
+  </body>
+</html>
